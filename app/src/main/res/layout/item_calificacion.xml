@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingStart="8dp"
+    android:paddingEnd="8dp">
+
+    <!-- 1. TEXTVIEW PARA EL NOMBRE DE LA MATERIA -->
+    <TextView
+        android:id="@+id/item_materia_nombre"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:padding="10dp"
+        android:textColor="@android:color/white"
+        tools:text="Nombre de la Materia Larga" />
+
+    <!-- 2. TEXTVIEW PARA EL PARCIAL 1 -->
+    <TextView
+        android:id="@+id/item_materia_p1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:minWidth="60dp"
+        android:padding="10dp"
+        android:textColor="@android:color/white"
+        tools:text="100" />
+
+    <!-- 3. TEXTVIEW PARA EL PARCIAL 2 -->
+    <TextView
+        android:id="@+id/item_materia_p2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:minWidth="60dp"
+        android:padding="10dp"
+        android:textColor="@android:color/white"
+        tools:text="100" />
+
+    <!-- 4. TEXTVIEW PARA EL PROMEDIO FINAL -->
+    <TextView
+        android:id="@+id/item_materia_final"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:minWidth="60dp"
+        android:padding="10dp"
+        android:textColor="@android:color/white"
+        android:textStyle="bold"
+        tools:text="100" />
+
+</LinearLayout>

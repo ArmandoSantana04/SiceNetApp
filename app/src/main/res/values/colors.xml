@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue_dark">#2F5382</color>
+    <!-- Nuevos colores -->
+    <color name="red_adeudo">#FF5252</color>
+    <color name="green_sin_adeudo">#4CAF50</color>
+    <color name="custom_button_blue">#4facfe</color>
+
+</resources>

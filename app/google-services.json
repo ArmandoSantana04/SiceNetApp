@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "651558588872",
+    "project_id": "sicenet-684e9",
+    "storage_bucket": "sicenet-684e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651558588872:android:c8cbdd0a9776fcaf67b0fd",
+        "android_client_info": {
+          "package_name": "mx.tecnm.cdhidalgo.sicenetapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZNlUpoq9vwFVqHL84UWSEsYWP9wrl_yY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,23 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/nav_calificaciones"
+            android:title="Calificaciones" />
+        <item
+            android:id="@+id/nav_kardex"
+            android:title="Kardex" />
+        <item
+            android:id="@+id/nav_carga_academica"
+            android:title="Carga Académica" />
+    </group>
+
+    <item android:title="Sesión">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:title="Cerrar Sesión" />
+        </menu>
+    </item>
+</menu>
+
+

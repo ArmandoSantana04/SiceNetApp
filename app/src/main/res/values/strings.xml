@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">SICENetApp</string>
+    <string name="open_drawer">Abrir</string>
+    <string name="close_drawer">Cerrar</string>
+
+</resources>
